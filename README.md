@@ -64,23 +64,15 @@ The integration uses alert fingerprints to associate notifications with incident
 
 For investigation, I implemented two complementary stages:
 
-1. Deterministic investigation
+1. Deterministic investigation - Python analyses the collected incident evidence and historical monitoring data to establish what the available information confirms.
 
-Python analyses the collected incident evidence and historical monitoring data to establish what the available information confirms.
-
-2. AI-assisted assessment
-
-Ollama runs qwen2.5:1.5b-instruct locally. The model receives the deterministic findings and produces an additional assessment, including possible explanations and further verification steps.
+2. AI-assisted assessment - Ollama runs qwen2.5:1.5b-instruct locally. The model receives the deterministic findings and produces an additional assessment, including possible explanations and further verification steps.
 
 The AI output is not treated as confirmed root cause. Human review remains necessary.
 
 ## Practical Testing
 
 I tested the platform using controlled integration tests, duplicate-alert scenarios, synthetic evidence collection and network interface events.
-
-Test
-
-What it validated
 
 | Test | What it validated |
 |---|---|
