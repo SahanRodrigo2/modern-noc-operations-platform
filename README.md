@@ -166,8 +166,6 @@ The evidence confirmed the observed interface behaviour, but it did not establis
 <img width="1901" height="1015" alt="12-tshark-packet-analysis" src="https://github.com/user-attachments/assets/7631db11-24f9-43cc-93a5-2bb13d5596f6" />
 
 
-The automation directory contains the Python investigation, Jira integration and timeline collection components. The monitoring directory contains the Prometheus, Alertmanager, Alloy and Loki configuration files.
-
 ## Current Scope and Limitations
 
 The project demonstrates a working monitoring and incident-management workflow in a virtual lab. Some capabilities remain limited:
