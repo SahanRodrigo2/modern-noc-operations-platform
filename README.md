@@ -13,7 +13,7 @@ Incident workflow:
 
 Infrastructure Monitoring → Alert Detection → Alertmanager → Python Webhook → Jira Incident → Evidence Collection → Investigation → AI-Assisted Assessment → Human Validation → Recovery Verification
 
-Key Capabilities
+**Key Capabilities**
 
 Infrastructure monitoring: Monitor Ubuntu Server, Windows Server and VyOS network interfaces.
 
@@ -33,55 +33,21 @@ AI-assisted investigation: Use a locally hosted Qwen model through Ollama to pro
 
 Network troubleshooting: Capture and inspect network traffic using TShark.
 
-Technology Stack
+## Technology Stack
 
-Area
-
-Technologies
-
-Virtualization
-
-VMware Workstation Pro, EVE-NG
-
-Operating systems
-
-Ubuntu Server 24.04, Windows Server 2022
-
-Network infrastructure
-
-VyOS, SNMP
-
-Monitoring
-
-Prometheus, Node Exporter, Windows Exporter, SNMP Exporter
-
-Visualization
-
-Grafana
-
-Alert management
-
-Alertmanager
-
-Centralized logging
-
-Grafana Alloy, Loki
-
-Incident management
-
-Jira Service Management
-
-Automation
-
-Python, Bash, REST APIs, Webhooks
-
-AI investigation
-
-Ollama, Qwen 2.5 1.5B Instruct
-
-Packet analysis
-
-Wireshark, TShark
+| Area | Technologies |
+|---|---|
+| Virtualization | VMware Workstation Pro, EVE-NG |
+| Operating Systems | Ubuntu Server 24.04, Windows Server 2022 |
+| Network Infrastructure | VyOS, SNMP |
+| Monitoring | Prometheus, Node Exporter, Windows Exporter, SNMP Exporter |
+| Visualization | Grafana |
+| Logging | Grafana Alloy, Loki |
+| Alerting | Alertmanager |
+| Incident Management | Jira Service Management |
+| Automation | Python, Bash |
+| AI Investigation | Ollama, Qwen 2.5 1.5B Instruct |
+| Network Analysis | TShark | Wireshark |
 
 Lab Environment
 
