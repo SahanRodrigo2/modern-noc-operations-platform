@@ -13,25 +13,16 @@ Incident workflow:
 
 Infrastructure Monitoring → Alert Detection → Alertmanager → Python Webhook → Jira Incident → Evidence Collection → Investigation → AI-Assisted Assessment → Human Validation → Recovery Verification
 
-**Key Capabilities**
+## Key Capabilities
 
-Infrastructure monitoring: Monitor Ubuntu Server, Windows Server and VyOS network interfaces.
-
-Performance dashboards: Visualize Linux and Windows performance metrics using Grafana.
-
-Centralized logging: Collect Ubuntu system logs and Windows Event Logs using Grafana Alloy and Loki.
-
-Alert management: Use Prometheus alert rules and Alertmanager to detect and route infrastructure alerts.
-
-Jira integration: Automatically create incidents, handle duplicate notifications and process resolved alerts.
-
-Evidence collection: Preserve alert information, monitoring results, SNMP data and incident timelines.
-
-Deterministic investigation: Use Python to analyse collected evidence and historical monitoring data.
-
-AI-assisted investigation: Use a locally hosted Qwen model through Ollama to provide an additional evidence-based assessment.
-
-Network troubleshooting: Capture and inspect network traffic using TShark.
+- **Infrastructure monitoring:** Monitor Ubuntu Server, Windows Server and VyOS network interfaces.
+- **Performance dashboards:** Visualize Linux and Windows performance metrics using Grafana.
+- **Centralized logging:** Collect Ubuntu system logs and Windows Event Logs using Grafana Alloy and Loki.
+- **Alert management:** Use Prometheus alert rules and Alertmanager to detect and route infrastructure alerts.
+- **Jira integration:** Automatically create incidents, handle duplicate notifications and process resolved alerts.
+- **Evidence collection:** Preserve alert information, monitoring results, SNMP data and incident timelines.
+- **Deterministic investigation:** Use Python to analyse collected evidence and historical monitoring data.
+- **AI-assisted investigation:** Use a locally hosted Qwen model through Ollama to provide an additional evidence-based assessment.
 
 ## Technology Stack
 
