@@ -4,7 +4,7 @@ An end-to-end virtual NOC environment built to monitor infrastructure, detect in
 
 I developed this project to gain practical experience with infrastructure monitoring and NOC operations. Rather than building isolated dashboards, I connected monitoring, centralized logging, alert management, incident automation and AI-assisted investigation into one workflow.
 
-**Project Architecture**
+# Project Architecture
 
 <img width="1562" height="884" alt="00-noc-platform-architecture" src="https://github.com/user-attachments/assets/3f81299d-5acc-41dd-8809-39416ec2b7c4" />
 
@@ -13,7 +13,7 @@ Incident workflow:
 
 Infrastructure Monitoring → Alert Detection → Alertmanager → Python Webhook → Jira Incident → Evidence Collection → Investigation → AI-Assisted Assessment → Human Validation → Recovery Verification
 
-## Key Capabilities
+# Key Capabilities
 
 - **Infrastructure monitoring:** Monitor Ubuntu Server, Windows Server and VyOS network interfaces.
 - **Performance dashboards:** Visualize Linux and Windows performance metrics using Grafana.
