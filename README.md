@@ -1,10 +1,10 @@
-# # Modern NOC Operations & Intelligent Incident Monitoring Platform
+# Modern NOC Operations & Intelligent Incident Monitoring Platform
 
 An end-to-end virtual NOC environment built to monitor infrastructure, detect incidents, collect evidence, investigate alerts and manage incident recovery through Jira Service Management.
 
 I developed this project to gain practical experience with infrastructure monitoring and NOC operations. Rather than building isolated dashboards, I connected monitoring, centralized logging, alert management, incident automation and AI-assisted investigation into one workflow.
 
-# Project Architecture
+**Project Architecture**
 
 <img width="1562" height="884" alt="00-noc-platform-architecture" src="https://github.com/user-attachments/assets/3f81299d-5acc-41dd-8809-39416ec2b7c4" />
 
