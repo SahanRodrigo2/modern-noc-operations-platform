@@ -1,0 +1,40 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# VMware virtual machines
+*.vmx
+*.vmdk
+*.vmem
+*.vmsd
+*.vmsn
+*.nvram
+*.vmxf
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Logs and local incident data
+*.log
+incidents.json
+evidence/
+reports/
+investigation/timeline/MNOC-*/
+
+# Operating system files
+.DS_Store
+Thumbs.db

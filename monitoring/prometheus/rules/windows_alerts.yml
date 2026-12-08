@@ -1,0 +1,13 @@
+groups:
+  - name: windows_domain_controller
+    rules:
+      - alert: WindowsCriticalServiceDown
+        expr: windows_service_state{service=~"NTDS|DNS",state="running"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          category: windows
+          service: "{{ $labels.service }}"
+        annotations:
+          summary: "Critical Windows service {{ $labels.service }} is down"
+          description: "Service {{ $labels.service }} on {{ $labels.instance }} has not been running for 2 minutes."

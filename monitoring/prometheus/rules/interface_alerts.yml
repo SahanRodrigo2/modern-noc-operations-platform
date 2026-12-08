@@ -1,0 +1,12 @@
+groups:
+  - name: noc_network_alerts
+    rules:
+      - alert: InterfaceDown
+        expr: ifOperStatus{job="snmp_vyos",ifName=~"eth.*"} == 2
+        for: 1m
+        labels:
+          severity: warning
+          category: network
+        annotations:
+          summary: "Network interface is down"
+          description: "Interface {{ $labels.ifName }} on {{ $labels.instance }} has been down for more than 1 minute."
