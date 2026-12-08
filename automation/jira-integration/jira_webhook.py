@@ -8,11 +8,10 @@ import urllib.error
 import base64
 import tempfile
 import subprocess
-from pathlib import Path
 
 from dotenv import load_dotenv
 
-load_dotenv(Path(__file__).resolve().parent / ".env")
+load_dotenv("/opt/mnoc-jira/.env")
 
 JIRA_URL = os.getenv("JIRA_URL")
 JIRA_EMAIL = os.getenv("JIRA_EMAIL")

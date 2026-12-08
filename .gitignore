@@ -38,3 +38,11 @@ investigation/timeline/MNOC-*/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Track evidence collection source code, not generated evidence
+!automation/evidence/
+!automation/evidence/*.sh
+!automation/evidence/*.py
+
+!automation/ai-investigation/evidence/
+!automation/ai-investigation/evidence/*.py
