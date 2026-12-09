@@ -14,6 +14,21 @@ Incident workflow:
 
 Infrastructure Monitoring → Alert Detection → Alertmanager → Python Webhook → Jira Incident → Evidence Collection → Investigation → AI-Assisted Assessment → Human Validation → Recovery Verification
 
+## Technical Documentation
+
+The complete technical project documentation is available below.
+
+**[View Technical Project Documentation (PDF)](docs/technical-documentation/Modern_NOC_Operations_Technical_Documentation.pdf)**
+
+The 82-page document covers:
+
+- Project architecture and virtual lab environment.
+- Ubuntu and Windows Server configuration.
+- Prometheus monitoring and SNMP-based network monitoring.
+- Grafana dashboards, Alertmanager and centralized logging.
+- Jira incident automation and evidence collection.
+- Deterministic and AI-assisted incident investigation.
+- End-to-end testing, recovery verification and practical evidence.
 # Key Capabilities
 
 - **Infrastructure monitoring:** Monitor Ubuntu Server, Windows Server and VyOS network interfaces.
